@@ -1,0 +1,7 @@
+{
+  "name": "OmniPOS Elite",
+  "description": "A comprehensive, high-performance Point of Sale and Retail Management system featuring advanced inventory, multi-store support, AI-driven analytics, and restaurant-specific workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

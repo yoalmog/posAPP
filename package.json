@@ -1,0 +1,17 @@
+
+{
+  "name": "omnipos-elite",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Building web assets...' && mkdir -p dist && cp index.html dist/ && cp manifest.json dist/ && cp sw.js dist/ && echo 'Build complete.'",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "apk": "bash build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

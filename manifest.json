@@ -1,0 +1,41 @@
+
+{
+  "short_name": "OmniPOS",
+  "name": "OmniPOS Elite Management",
+  "description": "Enterprise-grade retail and restaurant management system.",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1556742049-139422cb0f5c?q=80&w=192&h=192&auto=format&fit=crop",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1556742049-139422cb0f5c?q=80&w=512&h=512&auto=format&fit=crop",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#4f46e5",
+  "background_color": "#0f172a",
+  "scope": "/",
+  "dir": "ltr",
+  "lang": "en-US",
+  "categories": ["business", "finance", "productivity"],
+  "shortcuts": [
+    {
+      "name": "New Sale",
+      "url": "/?view=pos",
+      "description": "Open POS directly"
+    },
+    {
+      "name": "Stock Levels",
+      "url": "/?view=inventory",
+      "description": "Check current inventory"
+    }
+  ]
+}
